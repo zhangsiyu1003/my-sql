@@ -1,4 +1,6 @@
-#drop table employee;
+-- SQL
+
+# drop table employee;
 
 create table emp(
     id int comment '编号',
@@ -112,3 +114,6 @@ select gender,count(*) from emp where age < 60 group by gender;
 select name,age from emp order by age,entrydate desc;
 # 5.查询性别为男且年龄在20-40岁（含）以内的前五个员工信息，对查询结果按年龄升序排序，年龄相同按入职时间升序排序
 select * from emp where gender = '男' and age between 20 and 40 order by age,entrydate limit 5;
+
+# 1.查询年龄大于15的员工姓名、年龄，并根据年龄进行升序排序
+select name,age from emp where age > 15 order by age;
